@@ -7,8 +7,11 @@
 | Skill | 适用任务与触发说明 | 指令 | 研究依据 |
 | --- | --- | --- | --- |
 | `interactive-explainers` | 设计、实现或检查通过滑块、按钮、可视状态、计算和动画解释技术机制的交互式教学内容。只有可控状态变化本身帮助理解算法、系统或科学概念时使用；只有导航、折叠、静态图表的长报告使用 reading-first-reports。 | [SKILL.md](skills/technical-content/interactive-explainers/SKILL.md) | [RESEARCH.md](research/technical-content/interactive-explainers/RESEARCH.md) |
+| `project-learning` | 面向已有软件、AI 系统或科研工程项目，制定技术学习路线，讲解业务动机、方案推导、关键机制、算法及数据演化，并将经过理解与讨论的内容整理为可独立复习的专题学习文档。用于接手陌生项目、系统性学习源码与设计、回顾项目技术细节或审查已有项目学习材料；不以逐文件源码导览、开发工作清单或面试题库代替机制学习。 | [SKILL.md](skills/technical-content/project-learning/SKILL.md) | [RESEARCH.md](research/technical-content/project-learning/RESEARCH.md) |
 | `reading-first-reports` | 创建、修改或检查可独立阅读的长篇 HTML 技术报告、研究总结与交互较少的在线文档，处理目录、深链接、引用、响应布局和打印 PDF。读者主要沿连续正文理解内容时使用；逐页演示选择 technical-presentations，状态驱动教学选择 interactive-explainers。 | [SKILL.md](skills/technical-content/reading-first-reports/SKILL.md) | [RESEARCH.md](research/technical-content/reading-first-reports/RESEARCH.md) |
-| `technical-presentations` | 策划、制作或修改论文讲解、科研进展、工作汇报、答辩、产品介绍及专题分享。覆盖选题与叙事共创、真实案例和证据组织、可独立阅读的逐页 PPT 文稿、按参考模板制作 PPTX/HTML/PDF，以及依据最终页面编写可直接朗读的逐页现场讲稿；按任务选择阶段，不强制生成文件或讲稿。 | [SKILL.md](skills/technical-content/technical-presentations/SKILL.md) | [RESEARCH.md](research/technical-content/technical-presentations/RESEARCH.md) |
+| `technical-interview-preparation` | 基于真实软件工程、AI 或计算机科学科研项目及候选人简历，准备技术面试的项目口述介绍、首轮面试问答、多轮技术追问及复习材料；也用于审核和改进现有面试稿或模拟项目面试。按面试官当前已知信息预测问题，核实回答的技术机制、论证、研究证据及个人贡献。不负责通用刷题、虚构项目经历或未经验证的成果包装。 | [SKILL.md](skills/technical-content/technical-interview-preparation/SKILL.md) | [RESEARCH.md](research/technical-content/technical-interview-preparation/RESEARCH.md) |
+| `technical-presentations` | 策划、制作与修订论文讲解、科研进展、工作汇报、答辩、产品介绍和专题分享等演示内容。用于与用户讨论选题、提炼观点、设计叙事主线、核实案例与证据、编写可独立阅读的逐页 PPT 文稿、按参考模板制作 PPTX/HTML/PDF，以及根据最终页面撰写可直接朗读的逐页现场讲稿。支持完整共创流程或从已有材料、已有页面直接完成指定阶段；不强制生成文件或讲稿。 | [SKILL.md](skills/technical-content/technical-presentations/SKILL.md) | [RESEARCH.md](research/technical-content/technical-presentations/RESEARCH.md) |
+| `technical-resume-writing` | 撰写、重组或审核软件工程、AI、计算机科学等技术岗位简历中的实习经历、项目经历及科研经历；从真实项目资料、个人分工和实验结果中挖掘技术贡献，组织问题背景、方法创新、研究过程与量化证据，压缩为可直接使用的简历条目。适用于项目贡献提炼、简历技术内容修改、实习与项目栏目分工及技术主张核查。不负责虚构经历、设计新实验或生成面试题库。 | [SKILL.md](skills/technical-content/technical-resume-writing/SKILL.md) | [RESEARCH.md](research/technical-content/technical-resume-writing/RESEARCH.md) |
 | `technical-writing` | 撰写、重组或精修技术文章、教程、概念解释、领域综述及论文面向工程读者的改写；涉及读者先备知识、贯穿实例、来源保持和技术说明时使用。面向学术投稿的正文改写使用 academic-writing。 | [SKILL.md](skills/technical-content/technical-writing/SKILL.md) | [RESEARCH.md](research/technical-content/technical-writing/RESEARCH.md) |
 
 ## 学术成果（`academic-writing`）
@@ -49,6 +52,6 @@
 | `testing-guide` | 依据已确认需求设计、实现和执行软件测试，验证功能、缺陷修复和重构的实际行为；关注独立测试预期、黑盒与白盒互补、集成边界、测试有效性及真实交付证据。无需为每次微小改动强制建立完整测试计划。 | [SKILL.md](skills/software-engineering/testing-guide/SKILL.md) | [RESEARCH.md](research/software-engineering/testing-guide/RESEARCH.md) |
 | `ui-ux-guide` | 设计、修改或审查真实用户界面、交互流程、视觉层级、界面文案、组件状态、响应布局和无障碍体验时使用。以用户实际任务和目标平台为依据，并通过运行页面检查；不负责整体系统架构或将启发式评价冒充用户研究。 | [SKILL.md](skills/software-engineering/ui-ux-guide/SKILL.md) | [RESEARCH.md](research/software-engineering/ui-ux-guide/RESEARCH.md) |
 
-共 **27** 项 Skill。
+共 **30** 项 Skill。
 
 如需安装，请将完整 Skill 目录（包括 `references/` 等配套文件）放入目标 Agent 支持的 Skills 位置。如何通过常驻规则按需发现本索引，参见 [config/AGENTS.md](config/AGENTS.md)。

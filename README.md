@@ -8,7 +8,7 @@ SkillHub 收录面向 AI Agent 的可复用专业 Skills。每个 Skill 提供�
 
 | 类别 | 主要任务 |
 | --- | --- |
-| [technical-content](skills/technical-content/) | 技术写作、演示、阅读型报告与交互解释 |
+| [technical-content](skills/technical-content/) | 技术写作、演示与现场讲稿、阅读型报告、交互解释、项目学习、技术简历与面试准备 |
 | [academic-writing](skills/academic-writing/) | 论文写作、科研图表、审稿意见处理、独立评审与事实核查 |
 | [research](skills/research/) | 文献研究、Idea、研究与实验设计、数据集、科研工程和结果分析 |
 | [software-engineering](skills/software-engineering/) | 需求、设计、编码、测试、排障、评审和专项工程质量 |
@@ -24,7 +24,7 @@ research/<category>/<name>/RESEARCH.md
 
 ## 外部 Skills 与工具推荐
 
-`external-skills/` 提供按任务分类的第三方 Skill / 工具 **链接索引**，共收录 **141 项**。这些资源不属于本仓库已安装的 Skills，也未复制其源码。Stars 是 GitHub 仓库级参考指标，不是 Skill 效果评分。
+`external-skills/` 提供按任务分类的第三方 Skill / 工具 **链接索引**，共收录 **144 项**。这些资源不属于本仓库已安装的 Skills，也未复制其源码。Stars 是 GitHub 仓库级参考指标，不是 Skill 效果评分。
 
 | 分类 | 外部资源索引 | 数量 |
 | --- | --- | ---: |
@@ -35,6 +35,7 @@ research/<category>/<name>/RESEARCH.md
 | 技术演示制作 | [查看资源](external-skills/05-technical-demos.md) | 14 |
 | 科研图形工具链 | [查看资源](external-skills/06-research-figures.md) | 23 |
 | 科研资料与 PPT 工具链 | [查看资源](external-skills/07-research-resources-presentations.md) | 31 |
+| Prompt 优化与重写 | [查看资源](external-skills/08-prompt-optimization.md) | 3 |
 
 外部资源主要服务于本仓库已有的四个方向：技术内容表达、学术成果、科研工作流、软件工程。具体能力、依赖与质量提示详见各分类文档；使用前请阅读第三方原始说明并按其许可证和服务条款执行。
 
@@ -50,14 +51,18 @@ research/<category>/<name>/RESEARCH.md
 
 ## 维护
 
-新增或调整 Skill 时，保持 `skills/` 与 `research/` 的同名分类与对应关系，并根据需要更新 `references/`。用标准库脚本重新生成索引：
+新增、修改、移动或删除 Skill 时，同步维护 `SKILL.md`、`agents/openai.yaml`、必要的 `references/` 及对应的 `RESEARCH.md`。简短描述须准确完整，不能直接截断长描述。
+
+`CATALOG.md` 由 Skill 元数据自动生成，不手动编辑。外部资源分类或数量变化时同步更新本页索引。提交前执行以下命令（Python 3.12，标准库）：
 
 ```bash
 python tools/generate_catalog.py
 python tools/generate_catalog.py --check
+python tools/validate_repo.py
+python -m unittest discover -s tests -p "test_*.py"
 ```
 
-`--check` 同时验证基本目录结构及索引是否与 Skill 元数据一致。专业方法或具体行为的正确性仍需按使用任务核查。
+`--check` 检查目录及索引；`validate_repo.py` 检查仓库内链接、参考文件与研究依据的引用、Agent 元数据必要字段及外部资源统计。GitHub Actions 在 Push 和 Pull Request 时自动执行检查，不自动修改文件。脚本遵循本仓库单行元数据和 Markdown 表格约定，不是完整 YAML/Markdown 解析器；外部链接可用性、描述语义及实际任务质量仍需人工核验。
 
 ## 许可
 
