@@ -8,7 +8,7 @@
 | --- | --- | --- | --- |
 | `interactive-explainers` | 设计、实现或检查通过滑块、按钮、可视状态、计算和动画解释技术机制的交互式教学内容。只有可控状态变化本身帮助理解算法、系统或科学概念时使用；只有导航、折叠、静态图表的长报告使用 reading-first-reports。 | [SKILL.md](skills/technical-content/interactive-explainers/SKILL.md) | [RESEARCH.md](research/technical-content/interactive-explainers/RESEARCH.md) |
 | `reading-first-reports` | 创建、修改或检查可独立阅读的长篇 HTML 技术报告、研究总结与交互较少的在线文档，处理目录、深链接、引用、响应布局和打印 PDF。读者主要沿连续正文理解内容时使用；逐页演示选择 technical-presentations，状态驱动教学选择 interactive-explainers。 | [SKILL.md](skills/technical-content/reading-first-reports/SKILL.md) | [RESEARCH.md](research/technical-content/reading-first-reports/RESEARCH.md) |
-| `technical-presentations` | 研究论文讲解、科研进展和其他技术演示的逐页内容组织与实际页面制作。用于解释论文背景与机制、编写可独立阅读的 PPT 文稿、修改现有演示，以及按需制作和检查 PPTX、HTML 或 PDF；不强制先生成幻灯片文件。 | [SKILL.md](skills/technical-content/technical-presentations/SKILL.md) | [RESEARCH.md](research/technical-content/technical-presentations/RESEARCH.md) |
+| `technical-presentations` | 策划、制作或修改论文讲解、科研进展、工作汇报、答辩、产品介绍及专题分享。覆盖选题与叙事共创、真实案例和证据组织、可独立阅读的逐页 PPT 文稿、按参考模板制作 PPTX/HTML/PDF，以及依据最终页面编写可直接朗读的逐页现场讲稿；按任务选择阶段，不强制生成文件或讲稿。 | [SKILL.md](skills/technical-content/technical-presentations/SKILL.md) | [RESEARCH.md](research/technical-content/technical-presentations/RESEARCH.md) |
 | `technical-writing` | 撰写、重组或精修技术文章、教程、概念解释、领域综述及论文面向工程读者的改写；涉及读者先备知识、贯穿实例、来源保持和技术说明时使用。面向学术投稿的正文改写使用 academic-writing。 | [SKILL.md](skills/technical-content/technical-writing/SKILL.md) | [RESEARCH.md](research/technical-content/technical-writing/RESEARCH.md) |
 
 ## 学术成果（`academic-writing`）
