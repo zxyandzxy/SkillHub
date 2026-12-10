@@ -6,12 +6,12 @@ SkillHub 收录面向 AI Agent 的可复用专业 Skills。每个 Skill 提供�
 
 从 [CATALOG.md](CATALOG.md) 按任务类型选择 Skill。目录分为四类：
 
-| 类别 | 主要任务 |
-| --- | --- |
-| [technical-content](skills/technical-content/) | 技术写作、演示与现场讲稿、阅读型报告、交互解释、项目学习、技术简历与面试准备 |
-| [academic-writing](skills/academic-writing/) | 论文写作、科研图表、审稿意见处理、独立评审与事实核查 |
-| [research](skills/research/) | 文献研究、Idea、研究与实验设计、数据集、科研工程和结果分析 |
-| [software-engineering](skills/software-engineering/) | 需求、设计、编码、测试、排障、评审和专项工程质量 |
+| 类别                                                | 主要任务                                                                                         |
+| --------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| [technical-content](skills/technical-content/)       | 技术写作、演示与现场讲稿、阅读型报告、交互解释、项目学习、技术简历与面试准备、科普与通识内容创作 |
+| [academic-writing](skills/academic-writing/)         | 论文写作、科研图表、审稿意见处理、独立评审与事实核查                                             |
+| [research](skills/research/)                         | 文献研究、Idea、研究与实验设计、数据集、科研工程和结果分析                                       |
+| [software-engineering](skills/software-engineering/) | 需求、设计、编码、测试、排障、评审和专项工程质量                                                 |
 
 标准路径为：
 
@@ -26,16 +26,16 @@ research/<category>/<name>/RESEARCH.md
 
 `external-skills/` 提供按任务分类的第三方 Skill / 工具 **链接索引**，共收录 **144 项**。这些资源不属于本仓库已安装的 Skills，也未复制其源码。Stars 是 GitHub 仓库级参考指标，不是 Skill 效果评分。
 
-| 分类 | 外部资源索引 | 数量 |
-| --- | --- | ---: |
-| 科研方法 | [查看资源](external-skills/01-research-methods.md) | 12 |
-| 论文写作与审查 | [查看资源](external-skills/02-paper-writing-review.md) | 13 |
-| Agent 软件工程工作流 | [查看资源](external-skills/03-agent-engineering-workflows.md) | 21 |
-| 软件验证与审查 | [查看资源](external-skills/04-software-verification-review.md) | 27 |
-| 技术演示制作 | [查看资源](external-skills/05-technical-demos.md) | 14 |
-| 科研图形工具链 | [查看资源](external-skills/06-research-figures.md) | 23 |
-| 科研资料与 PPT 工具链 | [查看资源](external-skills/07-research-resources-presentations.md) | 31 |
-| Prompt 优化与重写 | [查看资源](external-skills/08-prompt-optimization.md) | 3 |
+| 分类                  | 外部资源索引                                                      | 数量 |
+| --------------------- | ----------------------------------------------------------------- | ---: |
+| 科研方法              | [查看资源](external-skills/01-research-methods.md)                 |   12 |
+| 论文写作与审查        | [查看资源](external-skills/02-paper-writing-review.md)             |   13 |
+| Agent 软件工程工作流  | [查看资源](external-skills/03-agent-engineering-workflows.md)      |   21 |
+| 软件验证与审查        | [查看资源](external-skills/04-software-verification-review.md)     |   27 |
+| 技术演示制作          | [查看资源](external-skills/05-technical-demos.md)                  |   14 |
+| 科研图形工具链        | [查看资源](external-skills/06-research-figures.md)                 |   23 |
+| 科研资料与 PPT 工具链 | [查看资源](external-skills/07-research-resources-presentations.md) |   31 |
+| Prompt 优化与重写     | [查看资源](external-skills/08-prompt-optimization.md)              |    3 |
 
 外部资源主要服务于本仓库已有的四个方向：技术内容表达、学术成果、科研工作流、软件工程。具体能力、依赖与质量提示详见各分类文档；使用前请阅读第三方原始说明并按其许可证和服务条款执行。
 

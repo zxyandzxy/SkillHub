@@ -1,0 +1,92 @@
+/* 默认科普文章视觉：暖纸、墨色、青绿与暗金。 */
+:root {
+  color-scheme: light;
+  --paper: #fffdf9;
+  --ink: #2c3a4a;
+  --muted: #5a6977;
+  --green: #2f6255;
+  --gold: #8a6a2f;
+  --line: #e3d9c8;
+  --soft: #f5f0e6;
+  font-family: "Source Han Sans SC", "Microsoft YaHei", sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  padding: 24px 28px 36px;
+  font-size: 18px;
+  line-height: 1.85;
+  overflow-wrap: anywhere;
+}
+main, article { max-width: 48rem; margin: 0 auto; }
+header { margin-bottom: 28px; }
+h1 {
+  margin: 10px 0 18px;
+  font-size: clamp(26px, 3vw, 30px);
+  line-height: 1.4;
+  font-weight: 750;
+}
+h2 { margin: 38px 0 14px; font-size: 23px; line-height: 1.55; }
+h3 { margin: 26px 0 10px; font-size: 19px; line-height: 1.5; }
+p { margin: 0 0 18px; }
+strong { font-weight: 700; color: #243447; }
+a { color: var(--green); text-underline-offset: .2em; }
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 3px;
+}
+.lead { margin: 0; color: var(--muted); font-size: 18px; line-height: 1.8; }
+.byline, .video-byline { margin: 10px 0 0; color: var(--muted); font-size: 14px; line-height: 1.6; }
+figure { margin: 28px 0; }
+figure img, figure video, figure svg, img, video {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin-inline: auto;
+}
+figure svg { width: 100%; background: #fbf8f1; border: 1px solid var(--line); border-radius: 14px; }
+figcaption { margin-top: 10px; color: var(--muted); font-size: 15px; line-height: 1.75; }
+.audio-figure audio, audio { display: block; width: 100%; }
+video { width: 100%; }
+.video-wrap { max-width: 640px; margin: 16px auto 0; }
+blockquote { margin: 22px 0; padding: 12px 18px; background: var(--soft); border-left: 3px solid var(--gold); }
+blockquote p:last-child { margin-bottom: 0; }
+.table-wrap, .formula-wrap { max-width: 100%; overflow-x: auto; margin: 22px 0; }
+table { width: 100%; border-collapse: collapse; font-size: 16px; line-height: 1.65; }
+th, td { padding: 11px 13px; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: var(--soft); }
+.formula { margin: 20px 0; padding: 14px 16px; background: #f7f4ed; border-radius: 10px; text-align: center; font-family: Georgia, serif; font-size: 20px; overflow-x: auto; }
+.reading-note { margin: 28px 0; padding: 16px 18px; border-left: 3px solid var(--gold); background: #f7f2e8; }
+.reading-note h3 { margin: 0 0 6px; font-size: 17px; }
+.reading-note p { margin: 0; }
+.word-card { margin: 28px 0 0; padding-top: 18px; border-top: 1px solid var(--line); }
+.word-card h3 { margin: 0 0 10px; }
+.word-card p { margin: 0 0 10px; }
+.word-card .eg { display: block; margin-top: 2px; color: var(--muted); font-size: 15px; }
+.interactive-entry { margin: 24px 0; padding: 16px 18px; border: 1px solid var(--line); border-radius: 12px; background: #fbf8f1; }
+.interactive-entry p:last-child { margin-bottom: 0; }
+.interactive-entry a { display: inline-block; margin-top: 6px; padding: 8px 14px; border-radius: 8px; background: var(--green); color: #fff; text-decoration: none; font-size: 16px; }
+.small-note { color: var(--muted); font-size: 15px; }
+
+@media (max-width: 600px) {
+  body { padding: 20px 18px 28px; font-size: 18px; }
+  h2 { font-size: 22px; }
+  .lead { font-size: 17px; }
+  .table-wrap { margin-inline: -2px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

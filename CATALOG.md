@@ -7,6 +7,7 @@
 | Skill | 适用任务与触发说明 | 指令 | 研究依据 |
 | --- | --- | --- | --- |
 | `interactive-explainers` | 设计、实现或检查通过滑块、按钮、可视状态、计算和动画解释技术机制的交互式教学内容。只有可控状态变化本身帮助理解算法、系统或科学概念时使用；只有导航、折叠、静态图表的长报告使用 reading-first-reports。 | [SKILL.md](skills/technical-content/interactive-explainers/SKILL.md) | [RESEARCH.md](research/technical-content/interactive-explainers/RESEARCH.md) |
+| `popular-science-content` | 面向青少年及非专业公众策划、研究、创作、重写和审核科普及通识知识内容，或在核实授权后将优质文章原文保真地制作成本地 HTML。适用于学习科学、语言文化、文学历史、数学自然科学、科技工程、自然与世界知识、逻辑推理等领域的图文文章、科普故事和富媒体解释；涉及选题、资料调查、内容主线与认知路线、自然语言表达、证据核查、图片音视频、交互与网页阅读体验时使用。仅做专业技术教程、纯网页排版、独立交互程序或学术论文时优先使用相应专项 Skill。 | [SKILL.md](skills/technical-content/popular-science-content/SKILL.md) | [RESEARCH.md](research/technical-content/popular-science-content/RESEARCH.md) |
 | `project-learning` | 面向已有软件、AI 系统或科研工程项目，制定技术学习路线，讲解业务动机、方案推导、关键机制、算法及数据演化，并将经过理解与讨论的内容整理为可独立复习的专题学习文档。用于接手陌生项目、系统性学习源码与设计、回顾项目技术细节或审查已有项目学习材料；不以逐文件源码导览、开发工作清单或面试题库代替机制学习。 | [SKILL.md](skills/technical-content/project-learning/SKILL.md) | [RESEARCH.md](research/technical-content/project-learning/RESEARCH.md) |
 | `reading-first-reports` | 创建、修改或检查可独立阅读的长篇 HTML 技术报告、研究总结与交互较少的在线文档，处理目录、深链接、引用、响应布局和打印 PDF。读者主要沿连续正文理解内容时使用；逐页演示选择 technical-presentations，状态驱动教学选择 interactive-explainers。 | [SKILL.md](skills/technical-content/reading-first-reports/SKILL.md) | [RESEARCH.md](research/technical-content/reading-first-reports/RESEARCH.md) |
 | `technical-interview-preparation` | 基于真实软件工程、AI 或计算机科学科研项目及候选人简历，准备技术面试的项目口述介绍、首轮面试问答、多轮技术追问及复习材料；也用于审核和改进现有面试稿或模拟项目面试。按面试官当前已知信息预测问题，核实回答的技术机制、论证、研究证据及个人贡献。不负责通用刷题、虚构项目经历或未经验证的成果包装。 | [SKILL.md](skills/technical-content/technical-interview-preparation/SKILL.md) | [RESEARCH.md](research/technical-content/technical-interview-preparation/RESEARCH.md) |
@@ -52,6 +53,6 @@
 | `testing-guide` | 依据已确认需求设计、实现和执行软件测试，验证功能、缺陷修复和重构的实际行为；关注独立测试预期、黑盒与白盒互补、集成边界、测试有效性及真实交付证据。无需为每次微小改动强制建立完整测试计划。 | [SKILL.md](skills/software-engineering/testing-guide/SKILL.md) | [RESEARCH.md](research/software-engineering/testing-guide/RESEARCH.md) |
 | `ui-ux-guide` | 设计、修改或审查真实用户界面、交互流程、视觉层级、界面文案、组件状态、响应布局和无障碍体验时使用。以用户实际任务和目标平台为依据，并通过运行页面检查；不负责整体系统架构或将启发式评价冒充用户研究。 | [SKILL.md](skills/software-engineering/ui-ux-guide/SKILL.md) | [RESEARCH.md](research/software-engineering/ui-ux-guide/RESEARCH.md) |
 
-共 **30** 项 Skill。
+共 **31** 项 Skill。
 
 如需安装，请将完整 Skill 目录（包括 `references/` 等配套文件）放入目标 Agent 支持的 Skills 位置。如何通过常驻规则按需发现本索引，参见 [config/AGENTS.md](config/AGENTS.md)。
