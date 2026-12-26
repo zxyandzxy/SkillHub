@@ -1,0 +1,4 @@
+interface:
+  display_name: "知识学习"
+  short_description: "按你的问题逐步探索知识，随时回到主线，通过自主复述形成复习文档"
+  default_prompt: "用 $knowledge-learning 带我了解一个新概念，先给我全貌，再由我选择深入方向。"
