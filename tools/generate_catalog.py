@@ -13,6 +13,7 @@ CATEGORIES = [
     ("academic-writing", "学术成果"),
     ("research", "科研工作流"),
     ("software-engineering", "软件工程"),
+    ("learning", "学习与能力发展"),
 ]
 
 

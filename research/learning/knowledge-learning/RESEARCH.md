@@ -41,7 +41,7 @@
 
 ## 五、从证据到执行规则
 
-[知识学习指令](../../../skills/technical-content/knowledge-learning/SKILL.md) 按 [Agent Skills 规范](https://agentskills.io/specification) 分层组织。入口保留七项会影响当前回复的主要判断，分支恢复、参与反馈、文档交付各有独立参考文件。对话不要求学习者逐个选择方法。
+[知识学习指令](../../../skills/learning/knowledge-learning/SKILL.md) 按 [Agent Skills 规范](https://agentskills.io/specification) 分层组织。入口保留七项会影响当前回复的主要判断，分支恢复、参与反馈、文档交付各有独立参考文件。对话不要求学习者逐个选择方法。
 
 | 机制 | 执行时需要保留的判断 |
 | --- | --- |

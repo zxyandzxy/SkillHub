@@ -6,10 +6,10 @@
 
 | 当前主导任务 | 最少需要的信息 | 影响的决策 |
 | --- | --- | --- |
-| [知识学习](../../../skills/technical-content/knowledge-learning/SKILL.md) | 背景和已能解释的概念 | 从哪个关系开始、哪些术语需要补充 |
-| [系统学习](../../../skills/technical-content/systematic-learning/SKILL.md) | 相关领域与应用主题的入口 | 跨领域引用、主线恢复和深度选择 |
-| [能力训练](../../../skills/technical-content/deliberate-practice/SKILL.md) | 近似任务中的真实表现与辅助条件 | 选哪一个动作、保留多少帮助 |
-| [掌握验证](../../../skills/technical-content/learning-assessment/SKILL.md) | 旧题、旧提示、独立表现及适用条件 | 更换材料、限制提示、确定可比范围 |
+| [知识学习](../../../skills/learning/knowledge-learning/SKILL.md) | 背景和已能解释的概念 | 从哪个关系开始、哪些术语需要补充 |
+| [系统学习](../../../skills/learning/systematic-learning/SKILL.md) | 相关领域与应用主题的入口 | 跨领域引用、主线恢复和深度选择 |
+| [能力训练](../../../skills/learning/deliberate-practice/SKILL.md) | 近似任务中的真实表现与辅助条件 | 选哪一个动作、保留多少帮助 |
+| [掌握验证](../../../skills/learning/learning-assessment/SKILL.md) | 旧题、旧提示、独立表现及适用条件 | 更换材料、限制提示、确定可比范围 |
 
 ## 二、为什么要分开保存观察与判断
 
@@ -27,6 +27,6 @@
 
 ## 四、如何形成执行规则
 
-依据 [Agent Skills 规范](https://agentskills.io/specification) 拆分[档案入口](../../../skills/technical-content/learner-profile/SKILL.md)、[定位与选读](../../../skills/technical-content/learner-profile/references/storage.md)和[授权写入](../../../skills/technical-content/learner-profile/references/write.md)。[通用协作规则](../../../config/AGENTS.md)只说明如何发现个人配置。具体私有仓库地址只在个人环境维护。
+依据 [Agent Skills 规范](https://agentskills.io/specification) 拆分[档案入口](../../../skills/learning/learner-profile/SKILL.md)、[定位与选读](../../../skills/learning/learner-profile/references/storage.md)和[授权写入](../../../skills/learning/learner-profile/references/write.md)。[通用协作规则](../../../config/AGENTS.md)只说明如何发现个人配置。具体私有仓库地址只在个人环境维护。
 
 四个学习流程分别声明默认只读、当前用途与切换边界。规则缺失时保守处理。实际更新前核对目标和旧版本，再增量维护必要文件。结果检查既要看到应有的变化，也要确认无关档案没有被改动。

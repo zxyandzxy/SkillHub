@@ -45,7 +45,7 @@
 
 ## 五、如何形成执行规则
 
-按 [Agent Skills 规范](https://agentskills.io/specification) 组织[能力训练指令](../../../skills/technical-content/deliberate-practice/SKILL.md)。主文件保留五个决策，示例与文档维护细则按需读取。
+按 [Agent Skills 规范](https://agentskills.io/specification) 组织[能力训练指令](../../../skills/learning/deliberate-practice/SKILL.md)。主文件保留五个决策，示例与文档维护细则按需读取。
 
 1. 从主动请求或真实作品找训练重点。普通工作优先交付，训练建议留在自然停顿处。
 2. 预先明确粗略方向，根据上次表现决定眼前的一项练习，优先排除无关困难。
@@ -53,4 +53,4 @@
 4. 依据原始表现反馈，适时邀请自评。给学习者重新行动的机会，回看修正是否有效。
 5. 从可比表现判断调整方向。由学习者决定收尾，分别处理供教练使用的训练证据和供本人使用的主题指南。
 
-具体知识讲解可沿用[知识学习](../../../skills/technical-content/knowledge-learning/SKILL.md)。独立测评须另行区分已见材料和新材料，避免将训练时的帮助计入独立表现。
+具体知识讲解可沿用[知识学习](../../../skills/learning/knowledge-learning/SKILL.md)。独立测评须另行区分已见材料和新材料，避免将训练时的帮助计入独立表现。

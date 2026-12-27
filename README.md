@@ -4,7 +4,7 @@ SkillHub 收录面向 AI Agent 的可复用专业 Skills。每个 Skill 提供�
 
 ## 浏览 Skills
 
-从 [CATALOG.md](CATALOG.md) 按任务类型选择 Skill。目录分为四类：
+从 [CATALOG.md](CATALOG.md) 按任务类型选择 Skill。目录分为五类。
 
 | 类别                                                | 主要任务                                                                                         |
 | --------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
@@ -12,6 +12,7 @@ SkillHub 收录面向 AI Agent 的可复用专业 Skills。每个 Skill 提供�
 | [academic-writing](skills/academic-writing/)         | 论文写作、科研图表、审稿意见处理、独立评审与事实核查                                             |
 | [research](skills/research/)                         | 文献研究、Idea、研究与实验设计、数据集、科研工程和结果分析                                       |
 | [software-engineering](skills/software-engineering/) | 需求、设计、编码、测试、排障、评审和专项工程质量                                                 |
+| [learning](skills/learning/)                        | 学习与能力发展，涵盖[知识学习](skills/learning/knowledge-learning/SKILL.md)、[系统学习](skills/learning/systematic-learning/SKILL.md)、[能力训练](skills/learning/deliberate-practice/SKILL.md)、[掌握验证](skills/learning/learning-assessment/SKILL.md)和[个人学习档案](skills/learning/learner-profile/SKILL.md) |
 
 标准路径为：
 
@@ -37,7 +38,7 @@ research/<category>/<name>/RESEARCH.md
 | 科研资料与 PPT 工具链 | [查看资源](external-skills/07-research-resources-presentations.md) |   31 |
 | Prompt 优化与重写     | [查看资源](external-skills/08-prompt-optimization.md)              |    3 |
 
-外部资源主要服务于本仓库已有的四个方向：技术内容表达、学术成果、科研工作流、软件工程。具体能力、依赖与质量提示详见各分类文档；使用前请阅读第三方原始说明并按其许可证和服务条款执行。
+当前外部资源主要覆盖技术内容表达、学术成果、科研工作流和软件工程。具体能力、依赖与质量提示详见各分类文档；使用前请阅读第三方原始说明并按其许可证和服务条款执行。
 
 ## 让 Agent 使用 SkillHub
 

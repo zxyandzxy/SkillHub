@@ -49,11 +49,11 @@
 
 ## 五、如何形成执行规则
 
-[系统学习指令](../../../skills/technical-content/systematic-learning/SKILL.md) 采用 [Agent Skills 规范](https://agentskills.io/specification) 的入口与按需参考文件。四项机制分别对应以下决策。
+[系统学习指令](../../../skills/learning/systematic-learning/SKILL.md) 采用 [Agent Skills 规范](https://agentskills.io/specification) 的入口与按需参考文件。四项机制分别对应以下决策。
 
 1. **需求确定**　从对象、应用背景、已有基础、兴趣和实际约束判断范围。允许宽泛用途，不要求项目产出或考试标准。
 2. **体系构建**　先查领域覆盖，标明逻辑关系，再解释重点与了解两档的依据。已有材料与通用框架冲突时注明边界。
-3. **体系维护**　围绕新专题、自主修正和应用变化做最小更新。具体知识讲解沿用 [knowledge-learning](../../../skills/technical-content/knowledge-learning/SKILL.md)。已有笔记可直接归并，用户不必再次完成学习流程。
+3. **体系维护**　围绕新专题、自主修正和应用变化做最小更新。具体知识讲解沿用 [knowledge-learning](../../../skills/learning/knowledge-learning/SKILL.md)。已有笔记可直接归并，用户不必再次完成学习流程。
 4. **整合收尾**　响应用户指定的范围。用独立可读、关系准确、可往返的父子文档承载结果。HTML 优先复用 [阅读型报告](../../../skills/technical-content/reading-first-reports/SKILL.md)，有实际状态变化需求时再引入 [交互解释](../../../skills/technical-content/interactive-explainers/SKILL.md)。
 
 这套设计把知识结构、学习深度和文件是否存在分开。文档是可检查的知识成果，不能证明学习者在没有提示时能独立应用。共享学习档案、持续监控、时间安排和能力测评都不是此流程的前置要求。
