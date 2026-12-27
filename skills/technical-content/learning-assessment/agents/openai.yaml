@@ -1,0 +1,4 @@
+interface:
+  display_name: "掌握验证"
+  short_description: "通过独立作答和真实任务探索掌握边界，定位认知缺口并复查长期保持情况"
+  default_prompt: "用 $learning-assessment 验证我对这篇学习笔记的掌握程度，先从一个实际问题开始。"

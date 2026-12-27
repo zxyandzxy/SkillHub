@@ -1,0 +1,4 @@
+interface:
+  display_name: "系统学习"
+  short_description: "建立领域知识地图，按应用需求标明学习重点，持续整合父子文档"
+  default_prompt: "用 $systematic-learning 帮我为大模型研究建立强化学习知识地图，区分重点和了解，先写总览文档。"

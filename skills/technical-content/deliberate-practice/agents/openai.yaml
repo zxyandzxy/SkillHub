@@ -1,0 +1,4 @@
+interface:
+  display_name: "能力训练"
+  short_description: "从真实表现定位练习重点，逐步减少提示，通过反馈与重练改善能力"
+  default_prompt: "用 $deliberate-practice 陪我练习概括论文的核心贡献，每次只给一个任务，等我完成后再反馈。"
