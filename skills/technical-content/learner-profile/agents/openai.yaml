@@ -1,0 +1,4 @@
+interface:
+  display_name: "个人学习档案"
+  short_description: "按需读取个人学习背景、恢复进度，按明确指令分别归档学习成果与更新档案"
+  default_prompt: "用 $learner-profile 查找上次的学习主题和未解决的问题，只读不写。"
